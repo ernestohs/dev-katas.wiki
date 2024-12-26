@@ -1,0 +1,23 @@
+== Assignation ==
+The numeric system represented by '''Roman numerals''' originated in ancient Rome and remained the usual way of writing numbers throughout Europe well into the Late Middle Ages. Numbers in this system are represented by combinations of letters from the Latin alphabet. Roman numerals, as used today, are based on seven symbols:
+
+:{| class="wikitable"
+|-
+! Symbol
+|I
+|V
+|X
+|L
+|C
+|D
+|M
+|-
+! Value
+|1
+|5
+|10
+|50
+|100
+|500
+|1,000
+|}
